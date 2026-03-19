@@ -1,0 +1,306 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>أفق المعلم · منصة تطوير التفاعل الصفي</title>
+  <!-- Font Awesome 6 (مجاني) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- خطوط عربية حديثة -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: #0a0d14;
+      font-family: 'Tajawal', 'Cairo', sans-serif;
+      color: #eef3fc;
+      line-height: 1.7;
+      padding: 2rem 1rem;
+    }
+    .platform {
+      max-width: 1300px;
+      margin: 0 auto;
+      background: rgba(13, 18, 28, 0.9);
+      backdrop-filter: blur(10px);
+      border: 1px solid #2a3b5a;
+      border-radius: 60px;
+      padding: 2.8rem 2.5rem;
+      box-shadow: 0 30px 50px -20px black, 0 0 0 1px #1f3755 inset;
+    }
+    h1 {
+      font-size: 3.3rem;
+      font-weight: 800;
+      background: linear-gradient(145deg, #ffffff, #b0d5ff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      line-height: 1.2;
+    }
+    .title-badge {
+      background: #0f1e30;
+      border: 1px solid #3d5a82;
+      border-radius: 70px;
+      padding: 0.5rem 2rem;
+      display: inline-block;
+      margin-bottom: 1.5rem;
+      font-size: 1.3rem;
+      box-shadow: 0 5px 15px #00000040;
+    }
+    h2 {
+      font-size: 2.3rem;
+      border-right: 8px solid #3b82f6;
+      padding-right: 1.5rem;
+      margin: 2.5rem 0 1.8rem 0;
+      color: #cde1ff;
+      font-weight: 700;
+    }
+    h3 {
+      font-size: 1.8rem;
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 1.3rem;
+      color: #daeaff;
+    }
+    .grid-2 { display: grid; grid-template-columns: repeat(2,1fr); gap: 2rem; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3,1fr); gap: 2rem; }
+    @media (max-width:800px){ .grid-2,.grid-3{ grid-template-columns:1fr; } h1{ font-size:2.4rem; } }
+
+    .card {
+      background: #101a28;
+      border: 1px solid #2b405e;
+      border-radius: 40px;
+      padding: 2rem 2rem;
+      backdrop-filter: blur(5px);
+      transition: 0.2s;
+      box-shadow: 0 15px 25px -15px #00000080;
+    }
+    .card:hover { border-color: #4b7bc1; }
+
+    .list-leader {
+      list-style: none;
+    }
+    .list-leader li {
+      margin-bottom: 1.2rem;
+      display: flex;
+      gap: 1.2rem;
+      align-items: center;
+      background: #0d1422;
+      padding: 1rem 1.8rem;
+      border-radius: 60px;
+      border: 1px solid #29405d;
+      font-size: 1.2rem;
+    }
+    .list-leader li i { color: #32c48d; font-size: 1.6rem; width: 2rem; }
+
+    .quote-strip {
+      background: #0f2035;
+      border-radius: 60px;
+      padding: 1.6rem 2.5rem;
+      margin: 2rem 0;
+      border-right: 8px solid #f5b342;
+      font-size: 1.2rem;
+    }
+
+    .sentence-box {
+      background: #0a1829;
+      border-radius: 40px;
+      padding: 2rem;
+      border: 2px dashed #3b82f6;
+    }
+    .sentence-item {
+      background: #14273f;
+      padding: 1.2rem 2rem;
+      margin-bottom: 1rem;
+      border-radius: 60px;
+      font-size: 1.3rem;
+      border: 1px solid #3865a0;
+    }
+    .sentence-item i { margin-left: 1.5rem; color: #f5b342; }
+
+    .sep {
+      height: 2px;
+      background: linear-gradient(90deg, transparent, #3b82f6, #a855f7, transparent);
+      margin: 3.5rem 0;
+    }
+
+    .footer-info {
+      background: #0c1421;
+      border-radius: 50px;
+      padding: 2.5rem;
+      margin-top: 4rem;
+      border: 1px solid #2c4466;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .small-note { color: #8ca9d1; font-size: 1rem; margin-top: 1.5rem; text-align: center; }
+    .badge-icon {
+      background: #1d314b; border-radius: 50px; padding: 0.5rem 1.8rem; display: inline-block; margin-left: 0.8rem;
+    }
+  </style>
+</head>
+<body>
+<div class="platform">
+
+  <!-- ========== العنوان الرئيسي (معدل) ========== -->
+  <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; margin-bottom: 2rem;">
+    <div>
+      <span class="title-badge"><i class="fas fa-chalkboard-user" style="margin-left: 0.8rem;"></i>جلسة الدعم الأولى · المجمع التدريبي (تطوير أساليب نشطة)</span>
+      <h1>منصة أفق المعلم<br><span style="font-size: 2rem; background: linear-gradient(145deg,#aac8ff,#ffffff); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">تحويل الممارسات الصفية بتفاعل حقيقي</span></h1>
+    </div>
+    <div style="background: #152b44; border-radius: 70px; padding: 1rem 2rem; border:1px solid #3b5f8b;">
+      <i class="fas fa-hourglass-half"></i> المدة: ساعتان · التعلم النشط
+    </div>
+  </div>
+
+  <!-- ========== مرحلة التحضير قبل الاجتماع (كل التفاصيل) ========== -->
+  <h2><i class="fas fa-clipboard-list" style="margin-left: 1.5rem;"></i> مرحلة التحضير قبل الاجتماع</h2>
+  <div class="grid-2" style="margin-bottom: 2rem;">
+    <div class="card">
+      <h3><i class="fas fa-door-open" style="color:#5aa9ff;"></i> تجهيز الغرفة والمواد</h3>
+      <ul class="list-leader">
+        <li><i class="fas fa-check-circle"></i> اختيار غرفة تتسع لطاولات وكراسي كافية، وتوزيعها لمجموعات تسهل الحوار.</li>
+        <li><i class="fas fa-check-circle"></i> تجهيز فيلم الفيديو ومشاهدته مسبقاً، وتحديد المشاهد (أين تبدأ وأين تتوقف).</li>
+        <li><i class="fas fa-check-circle"></i> كتابة ملاحظة عن مدة المقاطع التي ستعرضها على المعلمين.</li>
+        <li><i class="fas fa-check-circle"></i> تجهيز أوراق بيضاء، أقلام، نسخ، بطاقات تعريف (اسم المعلم + المدرسة بخط واضح).</li>
+        <li><i class="fas fa-check-circle"></i> خطة إدارة الجلسة جاهزة أمامك.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3><i class="fas fa-chalkboard"></i> على السبورة / اللوح القالب</h3>
+      <ul class="list-leader">
+        <li><i class="fas fa-check-circle"></i> أهداف الجلسة مكتوبة.</li>
+        <li><i class="fas fa-check-circle"></i> العبارات الست حول التعلم (أتعلم على أحسن وجه...).</li>
+        <li><i class="fas fa-check-circle"></i> أسئلة حول فيلم الفيديو.</li>
+        <li><i class="fas fa-check-circle"></i> القرص الرقمي جاهز مع تحديد المشاهد.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ========== الترحيب وتسجيل الحضور ========== -->
+  <div class="quote-strip" style="background: #102132; border-color: #3b82f6;">
+    <i class="fas fa-smile-beam" style="font-size: 2.2rem; margin-left: 1.2rem; color: #f0c45a;"></i>
+    <strong>الترحيب:</strong> رحّب بالمعلمين فور وصولهم، اجعلهم يشعرون بالراحة. وزع بطاقات تعريف (الاسم، المدرسة). بعد أن يجلس الجميع رحّب بهم وأعلن الأهداف. مرّر ورقة الحضور للتوثيق.
+  </div>
+
+  <!-- ========== أهداف الجلسة (مكررة للتأكيد) ========== -->
+  <div style="background: #0e1e2f; border-radius: 40px; padding: 2rem; margin-bottom: 2.5rem; border:1px solid #3366aa;">
+    <h3 style="margin-top: 0;"><i class="fas fa-bullseye" style="color:#f5b342;"></i> أهداف هذه الجلسة (مدونة على السبورة)</h3>
+    <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+      <span class="badge-icon"><i class="fas fa-arrow-left"></i> تطوير فهم منحى “برنامج التطوير المهني المستمر للمعلم القائم على المدرسة: تحويل الممارسات الصفية”</span>
+      <span class="badge-icon"><i class="fas fa-arrow-left"></i> تطوير أساليب نشطة للتعليم والتعلم</span>
+      <span class="badge-icon"><i class="fas fa-arrow-left"></i> توظيف الطرائق التعليمية النشطة من خلال فهم وتطوير المعارف والمهارات</span>
+    </div>
+  </div>
+
+  <!-- ========== الجزء الأول: ما هو التعلم؟ (نص كامل) ========== -->
+  <h2><i class="fas fa-lightbulb"></i> الجزء الأول: ما هو التعلم؟</h2>
+  <div class="card" style="margin-bottom: 2rem;">
+    <p style="font-size:1.4rem; margin-bottom:1rem;"><i class="fas fa-pen"></i> ابدأ الجلسة: اطلب من الجميع إكمال العبارات التالية في دفتر الملاحظات (5 دقائق، بدون مناقشة).</p>
+    <div class="sentence-box">
+      <div class="sentence-item"><i class="fas fa-arrow-left"></i> <strong>أتعلم على أحسن وجه عندما</strong> _________________________</div>
+      <div class="sentence-item"><i class="fas fa-arrow-left"></i> <strong>أجد التعلم سهلاً عندما</strong> _________________________</div>
+      <div class="sentence-item"><i class="fas fa-arrow-left"></i> <strong>أجد صعوبة في التعلم عندما</strong> _________________________</div>
+      <div class="sentence-item"><i class="fas fa-arrow-left"></i> <strong>أجد التعلم ممتعاً عندما</strong> _________________________</div>
+      <div class="sentence-item"><i class="fas fa-arrow-left"></i> <strong>أجد التعلم مع الآخرين</strong> _________________________</div>
+      <div class="sentence-item"><i class="fas fa-arrow-left"></i> <strong>أجد التعلم منفرداً</strong> _________________________</div>
+    </div>
+
+    <div style="margin-top:2rem; background:#14273f; border-radius: 40px; padding:1.5rem 2rem;">
+      <p><i class="fas fa-users" style="color:#3ecf8e;"></i> <strong>بعد 5 دقائق:</strong> شكّل مجموعات ثنائية، يناقش كل معلم إجابته مع زميله (يكتشفوا المشترك وغير المشترك). بعد 8 دقائق: تنضم كل ثنائية إلى ثنائية أخرى لمناقشة الإجابات الجماعية، مع الاتفاق على الاستجابات المشتركة، وتحضير تغذية راجعة. (المدة 10-15 دقيقة).</p>
+      <p class="small-note" style="margin-top:1rem;">أثناء ذلك تجول بين المجموعات، استمع، ساعد بالأسئلة عند الحاجة. الهدف ليس استجابة جماعية بل الانخراط في نقاش حول التعلم.</p>
+    </div>
+  </div>
+
+  <!-- ========== تدوين الاستجابات على السبورة (محاكاة) ========== -->
+  <div style="background: #0f1d30; border-radius: 50px; padding: 2rem; margin:2rem 0;">
+    <h3><i class="fas fa-clipboard"></i> أوقف النقاش واطلب من كل مجموعة الإجابة على العبارة الأولى (للمتحدث). اكتبها على السبورة:</h3>
+    <div style="display: flex; flex-wrap: wrap; gap: 0.8rem;">
+      <span style="background:#1f3f65; border-radius: 40px; padding:0.7rem 2rem;">أكون مهتماً بـ...</span>
+      <span style="background:#1f3f65; border-radius: 40px; padding:0.7rem 2rem;">أجد حاجة لـ...</span>
+      <span style="background:#1f3f65; border-radius: 40px; padding:0.7rem 2rem;">أعرف ماذا سأتعلم</span>
+      <span style="background:#1f3f65; border-radius: 40px; padding:0.7rem 2rem;">لست جائعاً/تعباناً</span>
+      <span style="background:#1f3f65; border-radius: 40px; padding:0.7rem 2rem;">المعلم متحمس</span>
+      <span style="background:#1f3f65; border-radius: 40px; padding:0.7rem 2rem;">الدرس يتضمن أعمالاً</span>
+    </div>
+    <p style="margin-top:1.5rem;"><i class="fas fa-arrow-left" style="color:#ffaa33;"></i> شجعهم على التفكير فيما تعبر عنه هذه العبارات عن التعلم. نفذ الإجراء نفسه مع كل العبارات.</p>
+  </div>
+
+  <!-- ========== قائمة النقاط الرئيسة (التعلم...) ========== -->
+  <h2><i class="fas fa-list"></i> خلاصة النقاش: التعلم ...</h2>
+  <div class="grid-3" style="margin-bottom:2rem;">
+    <div class="card" style="text-align:center;"><i class="fas fa-smile" style="font-size:3rem; color:#f5b342;"></i><br> يجب أن يكون ممتعاً</div>
+    <div class="card" style="text-align:center;"><i class="fas fa-bullseye" style="font-size:3rem; color:#60a5fa;"></i><br> هادفاً</div>
+    <div class="card" style="text-align:center;"><i class="fas fa-brain" style="font-size:3rem; color:#c084fc;"></i><br> يتضمن تفكيراً نشطاً</div>
+    <div class="card" style="text-align:center;"><i class="fas fa-comments" style="font-size:3rem; color:#2dd4bf;"></i><br> تبادل أفكار للتعمق</div>
+    <div class="card" style="text-align:center;"><i class="fas fa-book" style="font-size:3rem; color:#f87171;"></i><br> يحتاج مصادر ذات صلة</div>
+    <div class="card" style="text-align:center;"><i class="fas fa-sliders" style="font-size:3rem; color:#a78bfa;"></i><br> يعدّل لاحتياجات المتعلمين</div>
+  </div>
+
+  <!-- ========== مناقشة اختلاف الأولويات ========== -->
+  <div class="quote-strip" style="border-right-color: #c084fc;">
+    <i class="fas fa-people-arrows" style="font-size:2rem; margin-left:1.2rem;"></i>
+    ناقش معهم مدى اختلاف الأولويات: بعضهم يحتاج إلى معرفة الهدف وإثارة الاهتمام، وآخرون يحتاجون للراحة والمشاركة النشطة. <strong>التعلم ليس عملية باتجاه واحد.</strong>
+  </div>
+
+  <!-- ========== ربط الأفكار ودور المعلم ========== -->
+  <h2><i class="fas fa-chalkboard-user"></i> دورنا كمعلمين في جعل الصف تفاعلياً</h2>
+  <div class="grid-2" style="margin:2rem 0;">
+    <div class="card">
+      <ul class="list-leader">
+        <li><i class="fas fa-check-circle"></i> تحضير الأنشطة</li>
+        <li><i class="fas fa-check-circle"></i> تنظيم الطلبة بطرائق مختلفة</li>
+        <li><i class="fas fa-check-circle"></i> توظيف استراتيجيات تعليمية متنوعة</li>
+        <li><i class="fas fa-check-circle"></i> توضيح النتاجات التعلمية</li>
+      </ul>
+    </div>
+    <div class="card">
+      <ul class="list-leader">
+        <li><i class="fas fa-check-circle"></i> معرفة أفضل طريقة للتعلم</li>
+        <li><i class="fas fa-check-circle"></i> التنظيم الإجرائي</li>
+        <li><i class="fas fa-check-circle"></i> تخطيط الدروس بشكل جيد</li>
+        <li><i class="fas fa-check-circle"></i> توظيف البيئة المحلية ولوحات العرض</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ========== تجريب الطرائق (عصف ذهني، عمل ثنائي، لوحات العرض) ========== -->
+  <div style="background: linear-gradient(125deg, #152d45, #0b1728); border-radius: 70px; padding: 2rem 3rem;">
+    <i class="fas fa-flask" style="font-size:2.5rem; color:#f5b342;"></i>
+    <strong style="font-size:1.5rem;">شجع المعلمين على تجريب:</strong> العصف الذهني، العمل الثنائي (الوحدة الأولى)، توظيف البيئة المحلية (الوحدة الثانية)، وتحويل الغرفة إلى بيئة ممتعة عبر لوحات العرض (الوحدة الثالثة). ركز على استراتيجية أو اثنتين حتى تزداد الثقة، ثم جرّب البقية لاحقاً.
+  </div>
+
+  <!-- ========== ختام الجلسة ========== -->
+  <div class="sep"></div>
+  <div style="display: flex; gap:2rem; flex-wrap: wrap; align-items: center; justify-content: space-between;">
+    <div><i class="fas fa-question-circle" style="color:#3b82f6; font-size:2rem;"></i> في النهاية: اسأل إن كان هناك أسئلة أو تعليقات، اشكرهم على المشاركة، تمنّ لهم التوفيق في الممارسات الصفية.</div>
+    <div style="background: #1b3450; border-radius: 60px; padding:0.8rem 2.5rem;">🔴 أغلِق الجلسة</div>
+  </div>
+
+  <!-- ========== برنامج تحويل الممارسات الصفية (الوصف الكامل من الصفحة الأخيرة) ========== -->
+  <div class="footer-info">
+    <div style="max-width: 750px;">
+      <h3 style="margin-top:0;">برنامج تحويل الممارسات الصفية</h3>
+      <p>برنامج التطوير المهني المستمر للمعلم القائم على المدرسة: "تحويل الممارسات الصفية" – بُعد رئيس من استراتيجية إصلاح التعليم في الأونروا. يهدف إلى تطوير أساليب تربوية تفاعلية وطرائق تعليمية تسهم في اندماج الطلبة، وترسيخ برنامج تدريبي في أثناء الخدمة لجميع معلمي الأونروا.</p>
+      <p>يتألف البرنامج من ستة مجمعات تدريبية صممت وفق نظام التعليم عن بعد، يركز كل منها على جوانب مختلفة من عمليتي التعليم والتعلم. صممت المجمعات كنصوص تفاعلية تتطلب التأمل في الممارسات وتجريب مناحي تعليمية جديدة متمركزة حول الطالب.</p>
+      <div style="margin-top:1.5rem; background:#0b1a2c; border-radius: 40px; padding:1rem 2rem;">
+        <i class="fas fa-map-pin"></i> ببارد وادي السير، ص.ب: 140157، عمان 11814، الأردن<br>
+        <i class="fas fa-phone"></i> 00962 6 580 8100  <i class="fas fa-fax" style="margin-right:1.5rem;"></i> 00962 6 580 8335<br>
+        <i class="fas fa-globe"></i> www.unrwa.org
+      </div>
+    </div>
+    <div><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='45' fill='%231d3554' stroke='%233b82f6' stroke-width='2'/%3E%3Cpath d='M30 40 L70 40 L60 70 L40 70 Z' fill='%233b82f6' opacity='0.3'/%3E%3C/svg%3E" alt="" style="opacity:0.6;"></div>
+  </div>
+
+  <!-- ========== ختم / إبداع ========== -->
+  <div class="small-note" style="border-top: 1px solid #2e4570; padding-top: 2rem; margin-top: 2rem;">
+    <i class="fas fa-crown" style="color: #f5b342;"></i> منصة أفق المعلم – تصميم داكن شامل لكل محاور الملف الأصلي. تم تعديل الاسم وإضافة لمسات عصرية مع الحفاظ على كل التفاصيل: التحضير، عبارات التعلم، النقاشات، الاستجابات، الأدوار، برنامج تحويل الممارسات.
+  </div>
+
+</div> <!-- end platform -->
+</body>
+</html>
